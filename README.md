@@ -1,5 +1,9 @@
 # Research Agent Source Verifier Skill for Muse AI
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A research agent source verifier skill for Muse AI that verifies a research agent's claims against primary sources before publishing.
 
 This research agent source verifier is for creators and builders who use Muse AI and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable research agent source verifier workflow instead of improvising each time.
